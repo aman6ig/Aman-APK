@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_panel"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etPromptFileName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:hint="filename.md"
+        android:textColor="@color/neon_cyan"
+        android:textSize="13sp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="6dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnChipRole"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_marginEnd="6dp"
+                android:fontFamily="monospace"
+                android:text="+ROLE"
+                android:textSize="10sp" />
+
+            <Button
+                android:id="@+id/btnChipConstraints"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:layout_marginEnd="6dp"
+                android:fontFamily="monospace"
+                android:text="+RULES"
+                android:textSize="10sp" />
+
+            <Button
+                android:id="@+id/btnChipOutput"
+                android:layout_width="wrap_content"
+                android:layout_height="30dp"
+                android:fontFamily="monospace"
+                android:text="+FORMAT"
+                android:textSize="10sp" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <EditText
+        android:id="@+id/etPromptFileContent"
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        android:background="@drawable/bg_input_terminal"
+        android:fontFamily="monospace"
+        android:gravity="top|start"
+        android:hint="# System Prompt Engineering..."
+        android:inputType="textMultiLine"
+        android:padding="10dp"
+        android:textColor="@color/text_primary"
+        android:textSize="12sp" />
+</LinearLayout>

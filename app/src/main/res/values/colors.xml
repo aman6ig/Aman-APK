@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#06090E</color>
+    <color name="bg_panel">#0D131D</color>
+    <color name="bg_panel_elevated">#121B28</color>
+    <color name="neon_green">#00FF9C</color>
+    <color name="neon_cyan">#00D4FF</color>
+    <color name="neon_pink">#FF3366</color>
+    <color name="neon_amber">#FFB020</color>
+    <color name="text_primary">#E6F1FF</color>
+    <color name="text_muted">#7D8FA8</color>
+    <color name="border_subtle">#1E2D3D</color>
+</resources>
